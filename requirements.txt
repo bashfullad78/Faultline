@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pytest
+httpx
+gitpython
+scikit-learn
+psycopg[binary]
+embedded-postgres
