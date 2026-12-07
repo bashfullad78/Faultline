@@ -96,9 +96,6 @@ One analysis runs at a time (single-slot queue); concurrent POSTs get `429`. Clo
 cd web && npm run build          # typecheck + production build (~126 kB gzipped JS)
 ```
 
-CI runs both jobs on every push and pull request: [`.github/workflows/ci.yml`](.github/workflows/ci.yml).
-Add the status badge once the GitHub repository exists.
-
 ## Limitations
 
 - **File-level SZZ is approximate.** It needs a fix keyword, and the last commit touching
