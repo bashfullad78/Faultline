@@ -1,0 +1,14 @@
+target-version = "py313"
+line-length = 88
+exclude = [".venv", ".data", "web", ".ruff_cache"]
+
+[lint]
+select = [
+    "E4", "E7", "E9", "F",   # syntax/undefined-name/style basics
+    "I",                      # import order
+    "UP",                     # pyupgrade
+    "BLE001",                 # blind except (noqa where deliberate)
+    "PLR0402", "PLW1510",     # import alias, subprocess check
+    "FURB",                   # modern-idiom rewrites
+    "RUF",                    # ruff-specific correctness
+]
